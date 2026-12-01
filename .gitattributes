@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+LICENSE text eol=lf
+*.desktop text eol=lf
+*.action text eol=lf
+*.yml text eol=lf
+*.kra binary
+*.png binary

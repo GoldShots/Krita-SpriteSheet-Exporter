@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=export_spritesheet
+X-Python-2-Compatible=false
+X-Krita-Manual=manual.html
+X-KDE-PluginInfo-Version=1.0.0
+Name=Export Spritesheet
+Comment=Preview animation ranges and export a PNG spritesheet with JSON timing and layout

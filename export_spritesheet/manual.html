@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Export Spritesheet</title></head>
+<body>
+<h1>Export Spritesheet</h1>
+<p>Open an animation and choose <b>Tools → Export Spritesheet…</b>. Each animation occupies one row in the PNG. The JSON next to it tells your game how many cells to play and at what frame rate.</p>
+<ol>
+<li>Give each row a name and enter its first and last timeline frames. Both endpoints are included. Arrange the rows in the order you want them in the sheet.</li>
+<li>Select a row to preview it. Scrub, step through its frames, or press Play. A held pose appears in every cell it occupies on the timeline.</li>
+<li>Click Export and choose a PNG filename. The companion JSON uses the same base name. The dialog asks before replacing existing output.</li>
+</ol>
+<p>Cells are the size of the original canvas. Visible layers are combined, positions stay fixed, and the end of a shorter row is padded with transparent cells. The exporter reads a temporary copy of your open document, including unsaved edits.</p>
+<h2>Try the sword flash</h2>
+<p>With the bundled source example <i>examples/sword-flash.kra</i>, enter attack from 10 through 15. Source frame 13 is the fourth cell. Change the start to 11 and the flash becomes the third cell. The source document stays at the frame and layer you were drawing on.</p>
+<p>In Settings → Configure Krita → Keyboard Shortcuts, search for <i>Export Spritesheet</i> to assign a shortcut.</p>
+</body></html>
